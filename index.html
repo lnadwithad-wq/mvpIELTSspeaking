@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IELTS Speaking by Mandy</title>
+  <link rel="icon" type="image/png" href="my-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="workspace has-sidebar">
+    <!-- Left Sidebar -->
+    <aside class="duo-sidebar" aria-label="Navigation">
+      <div class="duo-brand">
+        <img class="brand-logo" src="my-icon1.png" alt="Mandy">
+        <div>
+          <div class="brand-title">IELTS Speaking by Mandy</div>
+          <div class="brand-sub" id="total">Loading...</div>
+        </div>
+      </div>
+
+      <div class="sidebar-progress" id="sidebar-progress">
+        <span class="pill tier-core" id="practiced-pill">0 practiced</span>
+        <span class="pill tier-unique" id="audio-pill">0 recordings</span>
+      </div>
+
+      <div class="duo-section-label">Sections</div>
+      <nav id="part-nav" class="part-nav" aria-label="Speaking sections"></nav>
+
+      <div class="duo-section-label" id="themes-label">Themes</div>
+      <nav id="nav" class="theme-nav" aria-label="Themes"></nav>
+    </aside>
+
+    <!-- Main Workspace Body -->
+    <div class="workspace-body">
+      <header class="toolbar">
+        <label class="search-box" id="search-wrap">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input id="search" type="search" placeholder="Search questions, topics, or your notes..." aria-label="Search questions and notes">
+        </label>
+
+        <div class="toolbar-right">
+          <button type="button" id="btn-export" class="toolbar-btn" title="Export saved notes as JSON">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Export Notes</span>
+          </button>
+
+          <button type="button" id="btn-import" class="toolbar-btn" title="Import notes from JSON backup">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <span>Import</span>
+          </button>
+          <input type="file" id="import-file" accept="application/json" hidden>
+        </div>
+      </header>
+
+      <main id="main" class="page-main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
